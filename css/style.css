@@ -1,0 +1,892 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    position: fixed;
+    width: 90%;
+    height: 60px;
+    margin: 0px 100px;
+    background-color: white;
+    border-radius: 30px;
+    margin-top: 10px;
+    z-index: 20;
+}
+.logo{
+    width: 60px;
+    height: 60px;
+     border-radius: 100%;
+    background-size: cover;
+    margin-left: 50px;
+    display: inline-block;
+    background-image: url(../imge/download.png);
+}
+.n{
+   float:right;
+   padding: 10px 10px;
+}
+.name{
+    display: inline-block;
+    margin: 0px 10px;
+    width: 280px;
+    text-align: center;
+}
+.links{
+    float:right;
+    list-style: none;
+    margin-right:80px;
+}
+.links li {
+    display: inline-block;
+    margin: 20px 15px 0px 15px;
+    position: relative;
+}
+.links li a {
+    width: 70px;
+    height: 20px;
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+.links li a:hover{
+    color: rgb(1, 1, 182);
+}
+.links i{
+    margin: 0px 5px;
+}
+.links li a:hover i{
+    transform: translateX(-5px);
+    color: black;
+}
+
+/* .......................................................................... */
+header{
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-image: url(../imge/410.jpeg);
+
+}
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color:rgba(19, 36, 184, 0.5);
+}
+.contant{
+    width: 60%;
+    position: absolute;
+   text-align: center;
+   margin: 250px 300px;
+}
+.title1 {
+    color:white;
+    font-size: 45px;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.p1{  
+    letter-spacing: 2px;
+    margin: 15px 0px;
+}
+.btn0{
+    width: 140px;
+    padding: 17px 0px;
+    border: 0;
+    border-radius: 17px;
+    font-size: 18px;
+
+}
+.button2{
+ background-color:rgb(65, 25, 245);
+ color: white;
+ margin-left: 5px;
+}
+.button1{
+    background-color: white;
+    color: black;
+}
+.btn0:hover{
+    opacity: 0.6;
+}
+/* .................................................................... */
+main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.div1{
+    width: 50%;
+    height:400px ;
+    display: inline-block;
+    text-align: center;
+        text-transform: capitalize;
+        margin: auto;
+
+}
+.titlee2{
+    margin-top: 100px;
+}
+.p2{
+    margin: 50px 0px;
+    opacity: 0.7;
+}
+.button3{
+    background-color:blue;
+   color: white;
+   width: 110px;
+    padding: 17px 0px;
+    border: 0;
+    border-radius: 10px;
+    font-size: 15px;
+
+}
+.button3:hover{
+    background-color: rgb(0, 0, 255,0.9);
+    color: black;
+}
+.img1{
+    background-size: cover;
+    /* width: 400px; */
+    /* height: 700px; */
+}
+.img1 img{
+    border-radius: 25px;
+    width: 400px;
+    height: 500px;
+
+}
+.points{
+    float: right;
+}
+.point{
+    list-style: none;
+    display: flex;
+    width: 90px;
+    justify-content: space-between;
+    margin: 15px 230px 0px 150px;
+}
+.point1,.point2,.point3{
+    width: 17px;
+    height: 17px;
+    border-radius: 50% ;
+}
+.point1{
+   background-color:blue;
+}
+.point2,.point3{
+ background-color: rgb(180, 176, 176);
+}
+.point3:hover{
+    background-color: blue;
+}
+.point2:hover{
+    background-color: blue;
+}
+/* ............................................................................. */
+.section1{
+    width: 100%;
+    height: 100vh;
+}
+.title2{
+    text-align: center;
+    padding-top: 65px;
+    text-transform: capitalize;
+
+}
+.hr1{
+    width: 100px;
+    height: 2px;
+    margin: auto;
+    margin-top: 3px;
+    margin-bottom: 50px;
+    background-color: blue;
+}
+.parent{
+    width:80%;
+    position: absolute;
+    text-align: center;
+    margin: 20px 150px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.child1{
+    width: 26%;
+    border:solid blue 2px ;
+    border-radius: 20px;
+    height: 420px;
+    text-align: center;
+    position:relative;
+}
+.child1:hover{
+    transform: scale(1.1);
+}
+.child1:hover h2{
+    color: blue;
+}
+.child1:hover p{
+    opacity: 0.7;
+}
+.img2{
+    border-radius: 10px;
+    margin: 20px;
+}
+.p3{
+    margin: 20px 0px 30px 0px;
+}
+.button4{
+    width: 100px;
+    height: 30px;
+    border: 1px solid black;
+    background-color: rgb(65, 87, 197);
+    color: white;
+    border-radius: 10px;
+}
+.button4:hover{
+     border: 1px solid blue;
+     background-color: white;
+     color: blue;
+}
+/* ................................................................................. */
+.section2{
+    width: 100%;
+    height: 100vh;
+}
+.parent1{
+    width: 100%;
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-image: url(../imge/Purple\ fluid\ background\ frame\ _\ Free\ Vector.jfif);
+    background-size: cover;
+    background-position: center;
+    margin:auto ;
+    background-attachment: fixed;
+    margin: 20px 0px 0px 0px;
+}
+.title3{
+  text-align: center;
+  text-transform: capitalize;
+  padding: 100px 0px 30px 0px;
+}
+.p4{
+    padding: 80px 0px 60px 700px;
+    font-size: 18px;
+}
+.p5{
+    margin: 0px 15px;
+        font-size: 18px;
+}
+.p4:hover{
+    color: blue;
+    transform: translate(-5px,-5px);
+}
+.p5:hover{
+    color: blue;
+    transform: translate(-5px,-5px);
+}
+/* ............................................... */
+.section3{
+    width: 100%;
+    height: 60vh;
+    margin-top: 200px;
+    text-align: center;
+    background-color: rgb(122, 86, 255,0.7);
+}
+.div1{
+    margin: 20px 0px 20px 0px;
+}
+.p6{
+    margin: 40px 0px 30px 0px;
+}
+.img3{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+}
+.h{
+    float:right;
+    margin: 50px 0px 0px 0px;
+}
+.ime{
+    width: 300px;
+    margin: 0px 120px;
+}
+/* .................................................................. */
+.section4{
+ width: 100%;
+ height: 100vh;
+}
+.parent2{
+     margin: auto;
+    width: 95%;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,200px);
+    grid-template-areas: "div2 div3 div4 div5"
+    "div6 div7 div4 div5"
+    "div6 div7 div8 div9";
+}
+.div2{ grid-area: div2; }
+.div3{ grid-area: div3; }
+.div4{ grid-area: div4; }
+.div5{ grid-area: div5; }
+.div6{ grid-area: div6; }
+.div7{ grid-area: div7; }
+.div8{ grid-area: div8; }
+.div9{ grid-area: div9; }
+.div2:hover{
+    transform: scale(1.1);
+}
+.div3:hover{
+    transform: scale(1.1);
+}
+.div4:hover{
+    transform: scale(1.1);
+}
+.div5:hover{
+    transform: scale(1.1);
+}
+.div6:hover{
+    transform: scale(1.1);
+}
+.div7:hover{
+    transform: scale(1.1);
+}
+.div8:hover{
+    transform: scale(1.1);
+}
+.div9:hover{
+    transform: scale(1.1);
+}
+
+/* ....................................................................... */
+footer{
+    background-color: black;
+    color: white;
+    height: 40px;
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 300px;
+    width: 100%;
+    height: 80vh;
+    display: grid;
+    grid-template-columns:40% 15% 15% 15% 15%;
+    grid-template-rows: repeat(2,1fr);
+    grid-template-areas: "tit tit tit tit tit"
+    "div10  div11 div12 div13 div14"
+    "div15 div15 div15 div15 div15";
+}
+.tit{ 
+    grid-area: tit;
+    text-align: center; 
+    margin-top: 40px;
+}
+.div10{ grid-area: div10;
+     text-align: center;
+}
+.div11{ grid-area: div11;}
+.div12{ grid-area: div12;}
+.div13{ grid-area: div13;}
+.div14{ grid-area: div14;}
+.div15{ grid-area: div15;
+  margin: 10px 0px;
+}
+.tit hr{
+    width: 70%;
+    margin: 3% 15%;
+}
+footer div ul li{
+    list-style: none;
+    margin-top: 10px;
+}
+footer div{
+    text-align: start;
+    margin-top: -60px;
+}
+footer div h3{
+    margin: 20px 0px;
+}
+footer div ul li a{
+    text-decoration: none;
+    color: white;
+    text-transform: lowercase;
+}
+footer div ul li a:hover{
+    color: blue;
+    letter-spacing: 1px;
+}
+.div10{
+    display: flex;
+    padding: 20px 100px;
+}
+.div10 h2{
+    margin: 70px 20px;
+}
+span{
+    color:blueviolet;
+}
+.logo2{
+    width: 100px;
+    height: 100px;
+     border-radius: 100%;
+    background-size: cover;
+    display: inline-block;
+    margin: 30px 0px;
+    background-image: url(../imge/download.png);
+}
+.hearte{
+    animation: hearte 1.2s ease-in-out 0s infinite;
+     transform-style: preserve-3d; 
+}
+@keyframes hearte{
+    0%{
+        transform: translateZ(0px) scale(1.5);
+        color: black;
+    }
+    50%{
+        color: red;
+                transform: translateZ(150px) scale(1.5);
+
+    }
+    100%{
+                transform: translateZ(0px) scale(1.5);
+      color: black;
+    }
+}
+/* ........................................................................................ */
+
+*{
+margin: 0;
+padding: 0;
+}
+.card{
+display: grid;
+
+grid-template-columns: repeat(3,1fr);
+grid-template-rows: repeat(2,1fr);
+grid-template-areas:"p1 p2 p3"
+"p4 p5 p6" ;
+gap: 15px;
+justify-content: space-around;
+text-align: center;
+margin: 3%;
+
+}
+.card img{
+transition: 2s;
+}
+
+.pp1{
+grid-area: p1;
+border: 2px solid black;
+}
+
+.pp2{
+grid-area: p2;
+border: 2px solid black;
+}
+
+.pp3{
+grid-area: p3;
+border: 2px solid black;
+}
+.pp4{
+grid-area: p4;
+border: 2px solid black;
+}
+.pp5{
+grid-area: p5;
+border: 2px solid black;
+}
+.pp6{
+grid-area: p6;
+border: 2px solid black;
+}
+.bbb{
+background-color: blue;
+border: none;
+border-radius: 5px;
+color: #000;
+margin: 5%;
+width: 80px;
+height: 30px;
+}
+img:hover{
+transform: rotate(360deg);
+}
+.hhh:hover{
+translate: 90px 0;
+scale: 70px;
+}
+
+
+
+/* .......................................................................................*/
+@media (max-width:650px){
+    .n{
+        float: left;
+        font-size:20px ;
+        margin: 10px;
+    }
+    .logo{
+        margin: 10px 170px 0px 0px;
+    }
+   nav{
+    width: 130px;
+    height: 80vh;
+    margin: 5px 20px;
+    margin-top: 40px;
+   } 
+   .links li a{
+    font-size: 15px;
+   }
+   .links li{
+    margin: 15px 10px;
+   }
+   .links{
+    margin-right: 5px;
+    margin-top: 20px;
+   }
+   .contant{
+    width: 450px;
+    margin-top:-20px ;
+   }
+   header{
+    width: 650px;
+   }
+   .overlay{
+    width: 650px;
+   }
+   .contant{
+    margin: 100px 150px;
+   }
+   main{
+    display: block;
+    margin: auto;
+    height: 150vh;
+   }
+   .div1{
+    width:50%;
+    margin: 0px 200px;
+   }
+   .img1 img{
+    width: 300px;
+    height: 400px;
+    margin: 60px 200px 0px 200px;
+   }
+   .section1{
+    height: 250vh;
+   }
+   .parent{
+    display: block;
+   }
+   .title2{
+    margin: 100px 0px 0px 0px;
+   }
+   .hr1{
+    margin-left: 250px;
+   }
+   .child1{
+    width: 320px;
+    margin: 0px 20px;
+    height: 420px;
+    margin: 30px 0px;
+   }
+   .title3{
+    margin: 60px -50px 0px 20px;
+   }
+   .parent1{
+    width: 650px;
+    height: 450px;
+    background-size: cover;
+    text-align: center;
+   }
+   .p4{
+    padding: 40px 10px;
+    
+   }
+    .p5{
+    padding: 40px 10px;
+   }
+
+  .section3{
+    width:650px ;
+    height: 400px;
+    text-align: center;
+  }
+  .ime{
+    margin: 10px 20px;
+  }
+  .title4{
+    margin-top: 20px;
+  }
+  .parent2{
+    width: 650px;
+    height: 300vh;
+    display: grid;
+    padding: 0px 150px;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows:repeat(9,1fr);
+    gap: 1px;
+    grid-template-areas: "div2 ." "div3 ." "div4 div4" "div4 div4" "div5 div5" "div6 div6" "div7 div7" "div8 ." "div9 .";
+  }
+   footer{
+    margin-top: 1750px;
+}
+}
+
+
+/* ..................................................................................... */
+/* login */
+
+.lgin{
+    width: 100%;
+    height:100vh ;
+     background-repeat: no-repeat;
+    background-image: url(../imge/410.jpeg);
+
+}
+.log{
+    background-color: white;
+    border-radius: 20px;
+    width: 350px;
+    height: 310px;
+    padding-top: 20px;
+    text-transform: capitalize;
+        transition:1s;
+}
+.log:hover{
+    transform: scale(1.1);
+      box-shadow: 10px 10px 50px black;
+}
+.hl{
+    text-align: center;
+    margin: 20px 0px;
+    color: white;
+}
+.hl:hover{
+    color: blue;
+}
+.loog{
+        margin: 150px 500px;
+}
+ .inpt{
+    margin: 10px 30px;
+    width:200px ;
+    height: 30px;
+    border-radius: 8px;
+    border: solid 1px blue;
+ }
+ .inp{
+    margin: 10px 5px 10px 30px;
+ }
+ .inpo{
+    margin: 30px 30px 0px 30px;
+ }
+ .butt{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    margin: 30px 120px 10px 120px;
+    color: white;
+    background-color: rgb(0, 0, 255,0.8);
+ }
+ .butt:hover{
+    background-color: black;
+    color: white;
+ }
+ .forget{
+    margin: 0px 30px;
+ }
+ .regis{
+    text-align: center;
+ }
+ @media (max-width:650px){
+  .loog{
+    margin-left: 200px;
+    margin-top: 50px;
+  } 
+  .hl{
+    margin: 5px 150px;
+  } 
+ }
+/* ......................................................................... */
+/* registration */
+
+.registration{
+  width: 100%;
+    height:100vh ;
+     background-repeat: no-repeat;
+    background-image: url(../imge/410.jpeg);   
+}
+.regist{
+    background-color: rgb(162, 162, 248);
+    width: 350px;
+    height: 500px;
+    margin: 100px 550px;
+    border-radius: 20px;
+    transition: 1s;
+}
+.h-reg,.p-regs{
+    text-align: center;
+     text-transform: capitalize;
+     margin: 15px 0px;
+}
+
+.first{
+    width: 120px;
+    height: 30px;
+      margin: 15px 0px;
+}
+.fir{
+    margin: 0px 10px 0px 35px;
+}
+.user,.address,.phone{
+       margin: 15px 35px; 
+       width: 200px;
+       height: 30px;
+}
+.radio{
+     margin: 20px 60px;  
+}
+.butto{
+  width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    margin: 10px 130px;
+    color: white;
+    background-color: rgb(0, 0, 255,0.8);  
+}
+.regist:hover{
+    transform: scale(1.1);
+      box-shadow: 10px 10px 50px black;
+}
+.butto:hover{
+    background-color: black;
+    color: white;
+}
+ @media (max-width:650px){
+    .regist{
+            margin-left: 200px;
+             margin-top: 20px;
+    }
+ }
+/* ..................................................................................... */
+/* Booking */
+
+.booking{
+  width: 100%;
+    height:100vh ;
+     background-repeat: no-repeat;
+    background-image: url(../imge/410.jpeg);   
+}
+
+.book{
+    background-color: rgb(200, 200, 255);
+    width: 410px;
+    height: 450px;
+    margin: 90px 500px;
+    border-radius: 20px;
+        transition: 1s;
+}
+.book:hover{
+    transform: scale(1.1);
+          box-shadow: 10px 10px 50px black;
+}
+.h-book{
+    margin: 20px 0px;
+    text-align: center;
+    text-transform: capitalize;
+}
+.boo{
+    margin: 10px 60px;
+}
+.chik{
+    margin: 15px 0px 15px 100px;
+}
+.button-boox{
+    margin: 10px 170px;
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: rgb(0, 0, 255,0.8); 
+}
+.button-boox:hover{
+    color:white;
+    background-color: black;
+}
+.b{
+    text-align: center;
+     margin: 20px 0px;
+     text-transform: capitalize;
+}
+ @media (max-width:650px){
+    .book{
+            margin-left: 200px;
+             margin-top: 50px;
+    }
+ }
+/* ....................................................*/
+/* CONTACT */
+.doha1{
+background-color: black;
+color: white;
+width: 50%;
+padding: 15%;
+}
+.doha{
+    display: flex;
+    height: 100vh;
+}
+.doha2{
+padding: 100%;
+}
+.a{
+margin-top: 20px ;
+margin-bottom: 20px;
+padding: 10px;
+
+}
+.sup{
+    background-color: black;
+    color: white;
+    width: 100px;
+    height: 30px;
+
+}
+.sup:hover{
+    color: black;
+    background-color: white;
+}
+.data{
+    margin: 2px 10px 2px 1px;
+}
+ @media (max-width:650px){
+    .doha1{
+        width: 100%;
+        height: 70%;
+        text-align: center;
+        padding: -30%;
+    }
+    .doha{
+        display:block;
+        width: 100%;
+        height: 100vh;
+    }
+    .doha2{
+        padding:5%  40%;
+    }
+ }
